@@ -1,17 +1,49 @@
-# React + Vite
+# AI Text Summarizer ✨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Generative AI web application that converts long paragraphs into short, clear summaries using a Large Language Model.
 
-Currently, two official plugins are available:
+This project demonstrates practical real-world usage of Generative AI integrated into a web interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Paste long text, articles, or notes
+- Instantly generate a summarized version
+- Bullet-point formatted output
+- Clean and responsive user interface
+- Handles large paragraphs efficiently
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# AI-Text-Summarizer
+## 🧠 How It Works
+
+1. User enters long text into the input box  
+2. The application sends the text to a Generative AI model (Google Gemini API)  
+3. The AI processes and summarizes the content  
+4. The summary is displayed in clean bullet points  
+
+This shows how modern software can integrate AI capabilities into real applications.
+
+---
+
+## 🛠️ Tech Stack
+
+- React (Vite)
+- JavaScript (ES6)
+- Google Gemini Generative AI API
+- React Markdown
+- CSS
+
+---
+
+## 📸 Preview
+
+![Project Preview](public/preview.png)
+
+---
+
+## ⚙️ Installation & Setup
+
+Clone the repository:
+
