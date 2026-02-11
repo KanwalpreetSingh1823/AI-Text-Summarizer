@@ -1,0 +1,143 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Page Background ===== */
+body {
+  font-family: "Inter", sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 18px;
+}
+
+/* ===== Main Card ===== */
+.card {
+  width: 100%;
+  max-width: 720px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+  transition: 0.25s;
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  margin-top: 10px;
+  margin-bottom: 24px;
+  text-align: center;
+  font-size: 14.5px;
+  color: #64748b;
+}
+
+/* ===== Textarea ===== */
+textarea {
+  width: 100%;
+  height: 210px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  padding: 14px;
+  font-size: 15px;
+  font-family: "Inter", sans-serif;
+  resize: none;
+  outline: none;
+  transition: all 0.2s ease;
+  background: #f8fafc;
+  color: black;
+}
+
+textarea::placeholder {
+  color: #94a3b8;
+}
+
+textarea:focus {
+  border-color: #6366f1;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  font-size: 15.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  background: #c7d2fe;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ===== Result Section ===== */
+.result {
+  margin-top: 26px;
+  padding: 20px;
+  border-radius: 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.result h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.result pre {
+  white-space: pre-wrap;
+  line-height: 1.7;
+  font-size: 14.8px;
+  color: #334155;
+}
+
+.card:hover {
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.18);
+}
+
+.result ul {
+  padding-left: 22px;
+  margin-top: 10px;
+}
+
+.result li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.result strong {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.result p {
+  margin-bottom: 10px;
+}
